@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside the American Healthcare System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#5e2b97;--deep:#3f1c66;--ink:#2f2f33;--muted:#6b6b73;--line:#e4def0;--tint:#f6f2fb;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Source Sans 3","Source Sans Pro",system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:var(--purple)}
+h1,h2,h3,h4{font-family:Raleway,"Source Sans 3",sans-serif;line-height:1.15;color:#141414}
+button{font:inherit}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar .in{max-width:1200px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:14px}
+#toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--tint);color:var(--purple);font-weight:700;cursor:pointer}
+#toggle:focus-visible,nav a:focus-visible,.pn a:focus-visible{outline:3px solid #b99be0;outline-offset:2px}
+#toggle svg{width:18px;height:18px}
+#where{color:var(--muted);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:290px minmax(0,1fr);gap:44px}
+body.closed .wrap{grid-template-columns:minmax(0,1fr)}
+body.closed nav.toc{display:none}
+nav.toc{position:sticky;top:61px;align-self:start;max-height:calc(100vh - 61px);overflow:auto;padding:20px 0 40px;font-size:15px}
+nav.toc ul{list-style:none;margin:0;padding:0}
+nav.toc details{border-top:1px solid var(--line);padding:6px 0}
+nav.toc summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 0;font-family:Raleway,sans-serif;font-weight:700;font-size:14px;color:var(--purple)}
+nav.toc summary::-webkit-details-marker{display:none}
+nav.toc summary::before{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s;flex:none}
+nav.toc details[open]>summary::before{transform:rotate(45deg)}
+nav.toc a{display:block;text-decoration:none;color:var(--muted);padding:6px 10px;border-left:3px solid transparent;border-radius:0 6px 6px 0}
+nav.toc a:hover{color:var(--purple);background:var(--tint)}
+nav.toc a.on{color:var(--purple);border-left-color:var(--purple);background:var(--tint);font-weight:600}
+nav.toc .solo{border-top:1px solid var(--line);padding-top:8px}
+nav.toc .solo a{font-family:Raleway,sans-serif;font-weight:700;font-size:14px;color:var(--purple)}
+main{padding:28px 0 60px;max-width:780px}
+main section.view[hidden]{display:none}
+section.view>h2{font-size:clamp(28px,4vw,36px);color:var(--purple);margin:4px 0 18px;padding-bottom:14px;border-bottom:4px solid var(--purple)}
+.kicker{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 4px}
+h3{font-size:25px;margin:44px 0 12px}
+h4{font-size:20px;margin:32px 0 8px}
+p,li{margin:0 0 14px}
+ol,ul{padding-left:1.6em}
+mark{background:#fff35c;padding:0 .12em;color:inherit}
+del{text-decoration-thickness:2px;text-decoration-color:#888}
+sup a{text-decoration:none;font-weight:700}
+.lv{display:inline-block;padding:0 .45em;border-radius:.35em;font-weight:600;line-height:1.5}
+.c00ff00{color:#137a2a;background:#e2f6e5}.cffff00{color:#6f5b00;background:#fff2a8}
+.cff9900{color:#9a5200;background:#ffe7c7}.cff0000{color:#b3141b;background:#fde1e1}
+.c4a86e8{color:#245cbd;background:#e2ecfc}.c0000ff{color:#1a1ac4;background:#e4e4fb}
+.c9900ff{color:#6a1cbf;background:#efe3fd}.cff00ff{color:#9c1497;background:#fbe2fa}
+.callout-note{background:var(--tint);border-left:5px solid var(--purple);padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0}
+.callout-note p:last-child,.callout-note ul:last-child{margin-bottom:0}
+.tw{overflow-x:auto;margin:16px 0 26px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{background:var(--purple);color:#fff;font-family:Raleway,sans-serif;font-size:14px;text-align:center}
+th,td{padding:8px 10px;border:1px solid var(--line);text-align:center}
+th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(even){background:#faf8fd}
+.colophon{text-align:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted)}
+.colophon p{margin:0 0 6px;font-size:17px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+.pn a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;min-height:44px}
+.pn a:hover{border-color:var(--purple);background:var(--tint)}
+.pn small{display:block;color:var(--muted);font-size:13px}
+.pn b{color:var(--purple);font-weight:600}
+.pn .nx{text-align:right;grid-column:2}
+@media (max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+ nav.toc{position:static;max-height:none;padding:8px 0 16px;border-bottom:1px solid var(--line)}
+ main{padding-top:20px}
+}
+@media (max-width:600px){table{font-size:14px}th,td{padding:6px}.pn{grid-template-columns:1fr}.pn .nx{grid-column:1}}
+</style>
+<div class="bar"><div class="in">
+<button id="toggle" aria-expanded="true" aria-controls="toc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Contents</button>
+<span id="where"></span>
+</div></div>
+<div class="wrap">
+<nav class="toc" id="toc" aria-label="Contents"></nav>
+<main id="main">
+<section id="part-1" class="level2 view part">
+<h2 class="view part">Part 1: Scrutinizing Discrepancies</h2>
+<div class="callout-note" data-appearance="simple" data-icon="false">
+<p><strong>Section Overview</strong><br />
+In this section, I will:</p>
+<ul>
+<li>Introduce the American healthcare system and its flaws</li>
+<li>Look at how people of different religions, races, ethnicities,
+sexes, sexual orientations, and gender identities are treated
+differently within hospitals</li>
+</ul>
+</div>
+<p>Is healthcare fair for everyone?</p>
+</section>
+<section id="ch-1-1" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.1 Introduction to the
+American Healthcare System</h2>
+<section id="p-7" class="level3">
+<h3>Introduction</h3>
+<p>The US healthcare system is infamous for a very specific reason:
+though it offers world-class healthcare, the country it belongs to is
+the only developed nation that lacks universal healthcare coverage.</p>
+<p>This means that if your employer does not offer a health insurance
+plan for you as a benefit of working there, the inability to pay monthly
+insurance premiums, that can reach up to $600 per person per month, can
+destroy you financially should anything unfortunate happen to you that
+requires unexpected medical attention, treatment, or any other form of
+medical care.</p>
+<p>Consequently, the unique nature of this double-edged sword makes it a
+viable and interesting focus for researchers in the medical field.</p>
+<p><span id="p-8"></span>But this prominent, onerous issue present in
+the US healthcare system asks a much broader question, not just about
+the extent or accessibility of national healthcare, but about the
+quality and treatment, namely, the discrimination factor:</p>
+<p><strong>Are modern cultural competency training initiatives and
+programs adequate enough to address the barriers of intersectionality in
+American healthcare?</strong></p>
+<p>Phrased in a more rudimentary manner:</p>
+<p><strong>Is (American) healthcare fair for everyone?</strong></p>
+<p>Considering Obamacare and the Medicare &amp; Medicaid Act can only
+cover so much, this question becomes increasingly more significant and
+noteworthy.</p>
+<p><span id="p-9"></span>To further consolidate the framework necessary
+to answer that question, I need to address a simpler question:</p>
+<p><strong>Exactly what is cultural competency training (CCT), and how
+can it affect a patient’s overall healthcare experience?</strong></p>
+<p>As previously stated, affording healthcare is already a huge barrier
+for many immigrant, underrepresented, and otherwise minority-defined
+patients, and unfair or insensitive treatment within the hospital gates
+will only worsen the experience, make them feel as if they are unwelcome
+within the system, and indirectly turn them away.</p>
+<p>This is where CCT comes in. CCT is an initiative or program sponsored
+by a hospital that is designed to sensitivize care providers, nurses,
+and other hospital faculty to people of different cultures, religions,
+races, ethnicities, etc…essentially, different backgrounds. In recent
+years, this has also expanded to different gender identities.</p>
+<p><span id="p-10"></span>And with the introduction of CCT I have yet
+another, more complex question:</p>
+<p><strong>Is cultural competency training equally accessible to suit
+most patients?</strong></p>
+<p>More importantly:</p>
+<p><strong>Is research about major demographics equally accessible
+within healthcare?</strong></p>
+<p>Before I can implore further about the level of research available
+per demographic, or even answer those two questions, I need to clarify
+that “cultural” is not limited to religion or ethnicity in this case. I
+can then introduce the focal question of the project:</p>
+<p><strong>What is the healthcare experience like for people of
+different demographics?</strong></p>
+<p><span id="p-11"></span>My aim with this project is to explore the
+gaps in treatment between people of different demographics (namely,
+intersectionality) and explore how cultural competency training can help
+to fill in (or at least minimize) those gaps.</p>
+<p><strong>Intersectionality: The collective term for intersections of
+identity; i.e. anything that can be different or the same between two or
+more people, including but not limited to age, sex, religion, race,
+and/or ethnicity.</strong></p>
+<p>I collected research on a number of various intersections of
+identity, essentially a characteristic that is not only shared by many
+people but can also be different or the same between any two people. Now
+is the perfect time to mention exactly what I researched and how to
+understand my data.</p>
+<p><span id="p-12"></span>I looked at several different intersections of
+identity (otherwise known as sectors, factors, characteristics or
+categories) in terms of healthcare. Different traits, forms of a
+characteristic (for my purposes, called specimens), are compared with
+each other as to how people with said varying traits are treated within
+healthcare.</p>
+<p>To better understand what comparison is taking place, think of this
+question:</p>
+<p><strong>How are people of different _______s (e.g. religion) treated
+differently in terms of healthcare?</strong></p>
+<p>The following intersections of identity have been evaluated based on
+this question and will be presented today:</p>
+<ol type="1">
+<li>Religion</li>
+<li>Race</li>
+<li>Ethnicity</li>
+<li>Sex</li>
+<li>Sexual Orientation</li>
+<li>Gender Identity</li>
+</ol>
+<p>At the end of each section, I have “graded” each (e.g. religion)
+based on 3 key criteria, within the United States (see left):</p>
+<ol type="1">
+<li>How much is this demographic discriminated against in
+healthcare?</li>
+<li>How much research is available about this demographic’s treatment in
+healthcare and specific medical needs associated with the religion?</li>
+<li>How developed is cultural competency training that is suited
+specifically for this demographic?</li>
+</ol>
+<div class="callout-note" data-appearance="simple" data-icon="false">
+<p><strong>Grading Scale</strong></p>
+<p><strong>Criterion 1:</strong> <span class="lv c00ff00">None</span> |
+<span class="lv cffff00">Low</span> | <span
+class="lv cff9900">Medium</span> | <span
+class="lv cff0000">High</span><br />
+<strong>Default:</strong> <span class="lv c4a86e8">Minimal</span> |
+<span class="lv c0000ff">Limited</span> | <span
+class="lv c9900ff">Adequate</span> | <span
+class="lv cff00ff">Extensive</span></p>
+</div>
+</section>
+</section>
+<section id="ch-1-2" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.2 Healthcare Treatment by
+Religion</h2>
+<section id="p-14" class="level3">
+<h3>Introduction</h3>
+<p>The first intersection of identity I will be looking at today will be
+<strong>religion</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following religions:</p>
+<ol type="1">
+<li>Islam*</li>
+<li>Judaism*</li>
+<li><strong>Christianity*</strong></li>
+<li>Hinduism / other polytheistic religions</li>
+<li>Sikhism / Jainism / other religions of the Indian subcontinent</li>
+<li>Buddhism / Shintoism / others religions of Southeast Asia</li>
+<li>Baha’i / Zoroastrian (Parsi) / other religions of the Middle
+East</li>
+<li>Indigenous / Native American / other traditional practices</li>
+</ol>
+<p>*These are the three commonly recognized major world religions.</p>
+<p><span id="p-15"></span>At this time, it is worth noting that each
+section will have a <strong>control value</strong> that is highlighted
+in <strong>bold</strong> within the list of examined specimens (in this
+case, people of different religions). A background will also be provided
+for each religion.</p>
+<p>For the religion specimens, the control value is
+<strong>Christianity</strong>, as it is the dominant religion in the
+United States.</p>
+<p><strong>Control value: The specimen that is used as the baseline for
+comparison with other specimens; in other words, the ‘default’ or
+‘example’: typically, everything is done correctly in terms of how this
+specimen is handled.</strong></p>
+</section>
+<section id="p-16" class="level3">
+<h3>a. Islam</h3>
+<p>By far, Muslims have been studied more in terms of discrimination
+within the US than any other religion, especially post 9/11. But
+surprisingly, it’s not TSA agents that target Muslims the most; it’s the
+general public, whose negative sentiments towards Islam and Muslims
+extend far beyond the spaces of the airport.</p>
+<p>Apart from 2001, discrimination against Muslims has spiked in recent
+times. Discrimination against Muslims builds upon pre-existing negative
+stereotypes associated with Islam and with religious symbols like
+<em>hijabs</em>, such as the assumption that <em>hijab</em>-wearing
+women do not understand English and need interpreters.</p>
+<p><strong>Unless otherwise noted, there will be no quotes inside these
+boldfaces henceforth.</strong></p>
+<p><span id="p-17"></span><em>The following information is derived from
+a national survey about healthcare:</em></p>
+<p><strong>Out of 1264 Muslims, only 358 (28%) reported not experiencing
+discrimination in medical settings.</strong><sup><a
+href="#ref-1">1</a></sup> <strong>This implies that 72% of the Muslims
+were discriminated against.</strong></p>
+<p>Greater everyday discrimination and greater healthcare discrimination
+were associated with lower trust in clinicians and healthcare systems,
+increased odds of delaying healthcare, and lower odds of receiving
+preventive healthcare services. Women, younger adults, and those with
+markers of visible Muslim identity [i.e. beards, hijabs] reported
+greater healthcare discrimination.</p>
+<p><span id="p-18"></span>Let’s take a look at what role cultural
+competency training plays in this:</p>
+<p><strong>Few healthcare providers receive formal training regarding
+Islamic religious practices despite increasing Muslim patient
+populations.</strong><sup><a href="#ref-2">2</a></sup></p>
+<p>As you can see, there appears to be a significant gap between the
+level of research available on Muslim-targeted discrimination within the
+healthcare system and the level of cultural competency training
+available, on average, that is suited for Muslim patients.</p>
+<p>This creates a huge issue, as this situation is equivalent to being
+fully aware of a chronic problem while taking zero action or initiative
+to help mitigate the problem.</p>
+</section>
+<section id="p-19" class="level3">
+<h3>b. Judaism</h3>
+<p>Similar to Muslims, Jews have faced significant persecution in the
+Western world, with the peak of Jewish discrimination being during the
+Holocaust (1941-1945), which was known in Hebrew as the <em>Shoah</em>
+(שואה) or ‘catastrophe’, concentrated in Nazi Germany.</p>
+<p>Discrimination against Jews still persists and is dispersed across
+the globe.</p>
+<p>For example:</p>
+<p><strong>39.2% of Jewish respondents surveyed by the organization had
+experienced direct exposure to antisemitism in the healthcare
+setting.</strong><sup><a href="#ref-3">3</a></sup></p>
+<p><span id="p-20"></span>Let’s take a look at how well suited cultural
+competency training is for Jews:</p>
+<p><strong>Hospitals serving large Orthodox Jewish populations have
+increasingly incorporated kosher food services, Sabbath accommodations,
+and chaplaincy support into patient care.</strong><sup><a
+href="#ref-4">4</a></sup></p>
+<p>Though Anti-Semitism is indisputably existent, the quantity of
+accommodations available at American hospitals for Jews has
+significantly increased. This is due to an increase in the
+Jewish-American population over the last few decades.</p>
+</section>
+<section id="p-21" class="level3">
+<h3>c. Christianity</h3>
+<p>As I stated earlier, Christianity, being the dominant religion, is
+the control value:</p>
+<p><strong>Because Christianity has historically shaped American
+healthcare institutions, Christian norms are often embedded into
+standard healthcare practices without requiring specialized competency
+training.</strong><sup><a href="#ref-5">5</a></sup></p>
+<p>Christianity is also the largest world religion, with around 2.18
+billion followers.<sup><a href="#ref-6">6</a></sup></p>
+</section>
+<section id="p-22" class="level3">
+<h3>d. Hinduism</h3>
+<p>With over 1 billion followers worldwide<sup><a
+href="#ref-7">7</a></sup>, Hinduism is the third-biggest religion in the
+world, but because the majority of Hindus are concentrated within the
+Indian subcontinent (and nowhere near the Western world), there can be a
+severe lack of understanding for them in America:</p>
+<p><strong>Perceived interpersonal discrimination, while Asian Indians
+seek healthcare services, is associated with poor physical and mental
+health on the patients’ part. Yet, there is a paucity of research among
+Asian Americans or its subgroups.</strong><sup><a
+href="#ref-8">8</a></sup></p>
+<p><span id="p-23"></span>Let’s take a look at what role cultural
+competency training plays in this:</p>
+<p><strong>Many healthcare professionals report limited familiarity with
+Hindu beliefs and practices surrounding illness, diet, and end-of-life
+care.</strong><sup><a href="#ref-9">9</a></sup></p>
+<p>As I mentioned earlier, there is a very scarce quantity of research
+available on Hinduism. Consequently, cultural competency training suited
+for Hindus will also be limited, but because of the rising Hindu
+populations within the Americas, there may be a scope for the growth of
+these as well.</p>
+</section>
+<section id="p-24" class="level3">
+<h3>e. Sikhism</h3>
+<p>Though Sikhism is its own distinct, recognized religion, due to its
+perceived novelty and lack of familiarity within the States it is
+mentally and conceptually grouped along with all other major (primarily)
+Indian subcontinental religions by most Americans:</p>
+<p><strong>Sikh participants who wore turbans/scarves reported higher
+levels of discrimination than those who did not wear such religious
+symbols. As hypothesized, multiple regression analyses supported that
+discrimination is significantly associated with poorer self-reported
+mental and physical health while controlling for socioeconomic,
+acculturation, and social support factors.</strong><sup><a
+href="#ref-10">10</a></sup></p>
+<p><span id="p-25"></span>Let’s take a look at what role cultural
+competency training plays in this:</p>
+<p><strong>Healthcare providers often lack knowledge regarding Sikh
+articles of faith, including turbans, uncut hair, and religious modesty
+practices.</strong><sup><a href="#ref-11">11</a></sup></p>
+<p>Similar to the Hindu situation, there is a very limited quantity of
+research (and as a result, cultural competency training) available that
+is suited for Sikhs, Jains, or other religions that are concentrated
+around the Indian subcontinent, so it made the most sense to group them
+together because of the similarities in research disparity.</p>
+</section>
+<section id="p-26" class="level3">
+<h3>f. Buddhism</h3>
+<p>Although Buddhism has an established community within the United
+States, similar to Sikhism, it is more alien and novel than not, so
+levels of understanding are still relatively low within the United
+States:</p>
+<p><strong>Healthcare professionals must develop cultural competency to
+provide effective and respectful care for Buddhist patients.
+Understanding Buddhist beliefs and practices can improve communication,
+trust, and patient outcomes.</strong><sup><a
+href="#ref-12">12</a></sup></p>
+<p><span id="p-27"></span>Let’s take a look at what role cultural
+competency training plays in this:</p>
+<p><strong>Healthcare education increasingly emphasizes awareness of
+Buddhist perspectives on suffering, death, and meditation
+practices.</strong><sup><a href="#ref-11">11</a></sup></p>
+<p>Like the situation the Indian subcontinental conglomerate of
+religions faces, the amount of research available for Buddhists,
+Shintos, and other oriental religions, is not extensive enough to
+provide very much insight on their circumstances. However, healthcare
+workers are able to adequately accommodate Buddhists specifically.</p>
+</section>
+<section id="p-28" class="level3">
+<h3>g. Baha’i/Zoroastrianism</h3>
+<p>At this time, Baha’i and Zoroastrian followers are still considered
+an insignificant religious minority, though even this can be considered
+an accomplishment, as a few decades ago, these communities were
+nonexistent in the Western World.</p>
+<p><strong>Little published literature exists regarding healthcare
+accommodation and cultural competency involving smaller religious
+minorities such as Baha’i and Zoroastrian patients.</strong><sup><a
+href="#ref-13">13</a></sup></p>
+<p>It is also worth noting that there are less than 10 million Baha’i
+and 250,000 Zoroastrian followers worldwide,<sup><a
+href="#ref-14">14</a></sup> meaning there is little scope for their
+accommodation.</p>
+<p><span id="p-29"></span>As I stated earlier, because there is
+virtually no published literature going into detail about the specific
+medical practices that are observed by Baha’i and Zoroastrian followers,
+cultural competency training will be very difficult to tailor for
+them.</p>
+<p>This includes other Middle Eastern religious minorities such as
+Babism, Druze, Yazidism, Mandæism, and the Indian subcontinental
+Zoroastrian community known as Parsis.</p>
+<p>Additionally, other religious minorities such as paganism, Tenrikyo,
+Wicca, and many, many others (too many to list or count) are also
+included not within this branch, but within the “Minimal” research and
+CCT categories (excluding cults such as Scientology and all sects of
+Satanism).</p>
+</section>
+<section id="p-30" class="level3">
+<h3>h. Indigenous/Native American</h3>
+<p>Native Americans (the broader umbrella term for Alaskan Natives,
+American Indians, Native Hawaiians, and others) and indigenous tribes
+make up a relatively significant cultural group within the United
+States, so discrimination affects them too:</p>
+<p><strong>More than one in three Native Americans reported experiencing
+discrimination when seeking health care. Said discrimination in health
+care settings was often associated with delaying or avoiding medical
+care.</strong><sup><a href="#ref-15">15</a></sup></p>
+<p>It is also worth noting that because Native Americans have been
+around for significantly longer than the Pilgrims or Puritans who they
+interacted with, there is an adequate amount of research available about
+them.</p>
+<p><span id="p-31"></span>Let’s take a look at how developed cultural
+competency training is for them:</p>
+<p><strong>Medical schools and healthcare systems have increasingly
+implemented Indigenous cultural competency and historical trauma
+training programs. Cultural safety training is increasingly recognized
+as essential in caring for Indigenous patients.</strong></p>
+<p>As you can see, similar to other major religions, though the
+discrimination element is present, there is a semi-extensive amount of
+research on said discrimination as well as a decently tailored cultural
+competency training program element for indigenous persons.</p>
+</section>
+<section id="p-32" class="level3">
+<h3>i. Summary</h3>
+<p>Click <a href="#p-69">here</a> to access the summary table</p>
+</section>
+</section>
+<section id="ch-1-3" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.3 Healthcare Treatment by
+Race</h2>
+<section id="p-34" class="level3">
+<h3>Introduction</h3>
+<p>The second intersection of identity I will be looking at today will
+be <strong>race</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following races:</p>
+<ol type="1">
+<li><strong>White</strong></li>
+<li>Black</li>
+<li>Latino / Hispanic</li>
+<li>Asian</li>
+<li>Native American / Indigenous</li>
+<li>Hawaiian / Pacific Islander</li>
+</ol>
+</section>
+<section id="p-35" class="level3">
+<h3>a. White</h3>
+<p>White adults generally reported lower rates of discrimination in
+healthcare settings compared with racial and ethnic minority
+groups.<sup><a href="#ref-16">16</a></sup> As for cultural competency
+training, similar to Christianity, CCT has been built around them:</p>
+<p><strong>Cultural competency training programs in the United States
+primarily focus on improving care for racial and ethnic minority
+populations experiencing documented healthcare
+disparities.</strong><sup><a href="#ref-17">17</a></sup> <strong>Whites
+do not fall under this category.</strong></p>
+</section>
+<section id="p-36" class="level3">
+<h3>b. Black</h3>
+<p>Historically, Black people have been significantly discriminated
+against in the Western world. In one national survey, race/ethnicity
+discrimination was reported by 54.6% of non-Hispanic Black respondents
+who experienced discrimination.<sup><a href="#ref-16">16</a></sup></p>
+<p>Due to the sheer magnitude of Black discrimination in America,
+cultural competency training has been prepared for Black people in
+recent years:</p>
+<p><strong>Many medical schools and healthcare systems have implemented
+anti-racism and implicit bias training aimed at reducing disparities
+affecting Black patients. Cultural competency interventions frequently
+target racial disparities experienced by African American
+patients.</strong><sup><a href="#ref-18">18</a></sup></p>
+</section>
+<section id="p-37" class="level3">
+<h3>c. Latino / Hispanic</h3>
+<p>Hispanic individuals could receive up to a third less spending per
+capita on ambulatory care than the average person. In one national
+survey, race/ethnicity discrimination was reported as the basis of
+unfair treatment by 21.9% of Hispanic respondents who experienced
+discrimination.<sup><a href="#ref-19">19</a></sup> Additionally, the
+language barrier affects many Hispanics, so cultural competency training
+has been developed to reduce it:</p>
+<p><strong>Cultural competency training for Hispanic populations
+commonly includes language services, culturally appropriate
+communication, and family-centered healthcare approaches. Interpreter
+services and bilingual education are increasingly emphasized in
+healthcare systems serving Hispanics.</strong><sup><a
+href="#ref-19">19</a></sup></p>
+</section>
+<section id="p-38" class="level3">
+<h3>d. Asian</h3>
+<p>Similar to Hispanic people, Asian, Native Hawaiian, and Pacific
+Islander (non-Hispanic) individuals received less spending than the
+all-population mean on all types of care except dental. Asian Americans
+who experienced discrimination were more likely to report poorer mental
+health.<sup><a href="#ref-20">20</a></sup></p>
+<p><strong>Healthcare systems increasingly recognize the need for
+culturally and linguistically appropriate services for Asian American
+populations. Provider education regarding language barriers and
+culturally specific health beliefs has expanded alongside growing Asian
+American populations.</strong><sup><a href="#ref-21">21</a></sup></p>
+</section>
+<section id="p-39" class="level3">
+<h3>e. Native American/Indigenous</h3>
+<p>Refer to <strong>Section 1.2h</strong> for more info or click <a
+href="#p-30">here</a></p>
+</section>
+<section id="p-40" class="level3">
+<h3>f. Hawaiian/Pacific Islander</h3>
+<p>Native Hawaiian and Pacific Islander populations remain understudied
+despite significant health inequities. Asian, Native Hawaiian, and
+Pacific Islander individuals received less spending than the
+all-population mean on most types of care.<sup><a
+href="#ref-20">20</a></sup></p>
+<p>Let’s take a look at what cultural competency training plays in this
+situation:</p>
+<p><strong>Disaggregated training and culturally tailored interventions
+for Native Hawaiian and Pacific Islander populations remain
+limited.</strong><sup><a href="#ref-22">22</a></sup></p>
+</section>
+<section id="p-41" class="level3">
+<h3>g. Summary</h3>
+<p>Click <a href="#p-70">here</a> to access the summary table</p>
+</section>
+</section>
+<section id="ch-1-4" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.4 Healthcare Treatment by
+Ethnicity</h2>
+<section id="p-43" class="level3">
+<h3>Introduction</h3>
+<p>The third intersection of identity I will be looking at today will be
+<strong>ethnicity</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following ethnicities:</p>
+<ol type="1">
+<li>Latino / Hispanic</li>
+<li>Middle Eastern / North African</li>
+</ol>
+<p>*Please note, these options have been based on standard survey
+options for the “Ethnicity” category, and so there is a control value
+which has not been evaluated: “Not Hispanic or Latino”. This is too
+broad, so for my purposes it has been excluded.</p>
+</section>
+<section id="p-44" class="level3">
+<h3>a. Latino/Hispanic</h3>
+<p>Refer to <strong>Section 1.3c</strong> for more info or click <a
+href="#p-37">here</a></p>
+</section>
+<section id="p-45" class="level3">
+<h3>b. Middle Eastern/North African</h3>
+<p><em>Not to be confused with Islam (see</em> <strong><em>Section
+1.2a</em></strong> <em>for more info).</em></p>
+<p>In one national survey, participants identifying as Middle
+Eastern/North African reported higher levels of healthcare
+discrimination and mistrust compared with White participants. Arab
+Americans frequently report discrimination in healthcare settings
+associated with ethnicity, religion, language, and immigration
+status:<sup><a href="#ref-23">23</a></sup></p>
+<p><strong>Many healthcare professionals report limited familiarity with
+the cultural, linguistic, and religious needs of Arab and Middle Eastern
+patients. Middle Eastern and North African populations are frequently
+underrepresented or misclassified in healthcare research and
+training.</strong><sup><a href="#ref-23">23</a></sup></p>
+</section>
+<section id="p-46" class="level3">
+<h3>c. Summary</h3>
+<p>Click <a href="#p-71">here</a> to access the summary table</p>
+</section>
+</section>
+<section id="ch-1-5" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.5 Healthcare Treatment by
+Sex</h2>
+<section id="p-48" class="level3">
+<h3>Introduction</h3>
+<p>The fourth intersection of identity I will be looking at today will
+be <strong>sex</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following sexes:</p>
+<ol type="1">
+<li><strong>Male</strong></li>
+<li>Female</li>
+<li>Non-binary</li>
+</ol>
+</section>
+<section id="p-49" class="level3">
+<h3>a. Male</h3>
+<p>The major Western world societies are famously patrilineal, meaning
+men have historically been expected to be the leaders of said societies
+and women have been historically expected to follow and support them. As
+a result men are statistically less likely to report being dismissed by
+healthcare providers compared with women:<sup><a
+href="#ref-16">16</a></sup></p>
+<p><strong>Gender-based healthcare disparity interventions are
+frequently designed to address those that disproportionately affect
+women and gender minorities.</strong><sup><a
+href="#ref-24">24</a></sup></p>
+</section>
+<section id="p-50" class="level3">
+<h3>b. Female</h3>
+<p>Women have historically been underrepresented and under respected as
+functional members of Western civilization. In one national survey,
+women were significantly more likely than men to report discrimination
+in healthcare settings. Women’s pain was more likely to be
+underestimated or undertreated compared with men’s pain.<sup><a
+href="#ref-24">24</a></sup></p>
+<p><strong>Medical education increasingly includes training regarding
+gender bias, women’s pain undertreatment, and disparities in diagnosis
+and treatment. Research has demonstrated systematic gender bias in pain
+assessment and management.</strong><sup><a
+href="#ref-24">24</a></sup></p>
+</section>
+<section id="p-51" class="level3">
+<h3>c. Non-binary</h3>
+<p>Non-binary people still face discrimination, especially in the
+Western world. In one national survey, transgender and nonbinary adults
+frequently reported discrimination, refusal of care, and negative
+experiences in healthcare settings. Many nonbinary patients delayed or
+avoided healthcare because of fear of mistreatment or
+discrimination.<sup><a href="#ref-25">25</a></sup></p>
+<p><strong>Many healthcare providers report insufficient education and
+training regarding nonbinary and gender-diverse patients. Non-binary
+individuals frequently encounter providers unfamiliar with inclusive
+language, pronouns, and gender-diverse healthcare needs.</strong><sup><a
+href="#ref-26">26</a></sup></p>
+</section>
+<section id="p-52" class="level3">
+<h3>d. Summary</h3>
+<p>Click <a href="#p-72">here</a> to access the summary table</p>
+</section>
+</section>
+<section id="ch-1-6" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.6 Healthcare Treatment by
+Sexual Orientation</h2>
+<section id="p-54" class="level3">
+<h3>Introduction</h3>
+<p>The fifth intersection of identity I will be looking at today will be
+<strong>sexual orientation</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following sexual orientations:</p>
+<ol type="1">
+<li><strong>Heterosexual</strong></li>
+<li>Homosexual</li>
+<li>Bisexual</li>
+<li>Pansexual</li>
+<li>Asexual</li>
+</ol>
+</section>
+<section id="p-55" class="level3">
+<h3>a. Heterosexual</h3>
+<p>The majority of the world accepts only one sexual orientation:
+heterosexuality. Here, you are expected to be romantically, emotionally,
+and sexually attracted to only people of the opposite sex. Because this
+orientation is a corequisite of the sex binary followed by the Western
+world, it is also my control value for sexual orientation.</p>
+<p>Let’s take a look at what role cultural competence training plays in
+this:</p>
+<p><strong>Sexual minority adults were significantly more likely than
+heterosexual adults to report discrimination in healthcare
+settings.</strong><sup><a href="#ref-27">27</a></sup></p>
+</section>
+<section id="p-56" class="level3">
+<h3>b. Homosexual</h3>
+<p>Homosexuality has become fairly common in the Western world, but
+indubitably it is still discriminated against. In one national survey,
+nearly one in six LGBTQ adults reported postponing or avoiding medical
+treatment due to discrimination. Gay and Lesbian respondents frequently
+reported fear of discrimination, disrespectful treatment, and
+assumptions by healthcare providers.<sup><a href="#ref-27">27</a></sup>
+As for cultural competency:</p>
+<p><strong>Medical schools and healthcare systems have increasingly
+implemented LGBTQ cultural competency training aimed at reducing
+discrimination toward gay and lesbian patients. Training commonly
+includes inclusive communication, sexual history-taking, and reducing
+provider bias.</strong><sup><a href="#ref-28">28</a></sup></p>
+</section>
+<section id="p-57" class="level3">
+<h3>c. Bisexual</h3>
+<p>Bisexuality combines heterosexuality and homosexuality into one
+sexual orientation, but due to the latter aspect of this orientation, it
+is still highly discriminated against. In one national survey, bisexual
+respondents reported higher levels of psychological distress and
+discrimination compared with heterosexual respondents. They may
+experience discrimination from both heterosexual and homosexual
+communities, sometimes called double discrimination. As for cultural
+competency training:</p>
+<p><strong>Healthcare providers often receive limited training specific
+to bisexual patient experiences and health disparities. Bisexual
+individuals frequently report invisibility within healthcare
+environments.</strong><sup><a href="#ref-28">28</a></sup></p>
+</section>
+<section id="p-58" class="level3">
+<h3>d. Pansexual</h3>
+<p>The <em>pan</em> in pansexual comes from a Greek prefix meaning
+“all”. Pansexuality is different from bisexuality, which is still based
+on the sex binary. Pansexuality encompasses bisexuality and all other
+socially acceptable “genders” within the queer community, so a pansexual
+person could be sexually, romantically, and/or emotionally attracted to
+anyone regardless of gender or sexual orientation. In one national
+survey, individuals with pansexual and multisexual identities frequently
+reported stigma, invisibility, and healthcare discrimination:<sup><a
+href="#ref-29">29</a></sup></p>
+<p><strong>Pansexual and multisexual identities remain underrepresented
+in healthcare education and provider training. Providers may lack
+familiarity with the experiences and terminology associated with
+pansexual identities.</strong><sup><a href="#ref-29">29</a></sup></p>
+</section>
+<section id="p-59" class="level3">
+<h3>e. Asexual</h3>
+<p>Though pansexuality is relatively rare within the queer community,
+even rarer is asexuality. An asexual (Greek prefix <em>a-</em> meaning
+‘not’) person has no romantic or sexual attraction to anyone. In one
+national survey, asexual individuals frequently reported healthcare
+providers lacking awareness or understanding of asexuality:<sup><a
+href="#ref-30">30</a></sup></p>
+<p><strong>Many healthcare professionals report little familiarity with
+asexual identities and experiences. Asexual individuals frequently
+describe healthcare encounters involving misunderstanding or
+pathologization of their orientation.</strong><sup><a
+href="#ref-31">31</a></sup></p>
+</section>
+<section id="p-60" class="level3">
+<h3>f. Summary</h3>
+<p>Click <a href="#p-73">here</a> to access the summary table</p>
+</section>
+</section>
+<section id="ch-1-7" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">1.7 Healthcare Treatment by
+Gender Identity</h2>
+<section id="p-62" class="level3">
+<h3>Introduction</h3>
+<p>The final intersection of identity I will be looking at today will be
+<strong>gender identity</strong>.</p>
+<p>More specifically, how the healthcare experience is for people of the
+following gender identities:</p>
+<ol type="1">
+<li><strong>Cisgender</strong></li>
+<li>Transgender</li>
+<li>Genderfluid</li>
+</ol>
+</section>
+<section id="p-63" class="level3">
+<h3>a. Cisgender</h3>
+<p>Cisgenderism is the control value within the gender identity sector
+for a very simple reason: it is the standard, the norm of the Western
+world. Essentially, cisgenderism is the term for the nature of staying
+the same sex for one’s whole life. Simply put, no other gender
+identities existed on a large scale until the late 20th century.</p>
+<p>As for cultural competency training, like all control values,
+cisgenderism has helped shape American institutions, hence CCT is built
+around them:</p>
+<p><strong>Transgender respondents were substantially more likely than
+cisgender respondents to report negative healthcare
+experiences.</strong><sup><a href="#ref-25">25</a></sup></p>
+</section>
+<section id="p-64" class="level3">
+<h3>b. Transgender</h3>
+<p>Transgenderism has been frowned upon since its introduction within
+modern day society, though discrimination has faded slightly in the past
+few decades. In one national survey, 33% of respondents who saw a health
+care provider in the past year reported having at least one negative
+experience related to being transgender. 23% of respondents reported not
+seeing a doctor when they needed to because of fear of being mistreated
+as a transgender person.<sup><a href="#ref-25">25</a></sup></p>
+<p><strong>Despite increasing inclusion of LGBTQ health topics in
+medical education, training specific to transgender patient care remains
+variable and often insufficient. Transgender patients frequently report
+discrimination and lack of provider knowledge in healthcare
+settings.</strong><sup><a href="#ref-31">31</a></sup></p>
+</section>
+<section id="p-65" class="level3">
+<h3>c. Genderfluid</h3>
+<p>The exact meaning of genderfluidity is still relatively unclear and
+murky within the Western world society. It implies that one has a
+flexible socio-personal gender that can shift overtime between male,
+female, agender, non-binary, and all other accepted social genders
+within the queer community. In one national survey, Nonbinary and
+gender-diverse respondents frequently reported misunderstanding,
+misgendering, and discrimination in healthcare settings. Many
+gender-diverse individuals delayed or avoided medical care because of
+anticipated discrimination:<sup><a href="#ref-26">26</a></sup></p>
+<p><strong>Nonbinary and gender-diverse identities, including
+genderfluid individuals, are often grouped together in training
+materials, which can limit specificity of clinical education. Healthcare
+providers frequently report limited training on gender-diverse patient
+identities and inclusive clinical communication.</strong><sup><a
+href="#ref-26">26</a></sup></p>
+</section>
+<section id="p-66" class="level3">
+<h3>d. Summary</h3>
+<p>Click <a href="#p-74">here</a> to access the summary table</p>
+<p>(end of “Healthcare Treatment by Gender Identity” section)</p>
+</section>
+</section>
+<section id="ch-1-8" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">Data Tables from Part 1</h2>
+<section id="p-68" class="level3">
+<h3>Instructions</h3>
+<p>Here you will find a collection of all the data tables from all 6
+criteria I viewed, conveniently gathered into one place.</p>
+<p>Please note:</p>
+<ul>
+<li>For more information on how to use the summary tables, please click
+<a href="#p-12">here</a>.</li>
+<li>The control value for each section will be in
+<strong>boldface</strong>. If you need a refresher about what a control
+value is, please click <a href="#p-15">here</a>.</li>
+<li>Additionally, the end of each section will have a link to its own
+summary table.</li>
+<li>There will not be a link to any part of this section (including
+individual summary tables) in the table of contents or anywhere else in
+this presentation.</li>
+</ul>
+</section>
+<section id="p-69" class="level3">
+<h3>Religion Summary Table</h3>
+<p>To view the original section please click <a
+href="#p-14">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Religion</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Christianity</strong></td>
+<td style="text-align: center;"><span
+class="lv c00ff00">None</span></td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;">Not measured</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Islam</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Judaism</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hinduism</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sikhism</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Buddhism</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Baha’i</td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Indigenous</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="p-70" class="level3">
+<h3>Race Summary Table</h3>
+<p>To view the original section please click <a
+href="#ch-1-3">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Race</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">White*</td>
+<td style="text-align: center;"><span
+class="lv c00ff00">None</span></td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;">Not measured</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Black</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Latino / Hispanic</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Asian</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Indigenous</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;">Refer to <strong>1.2i</strong></td>
+<td style="text-align: center;">Refer to <strong>1.2i</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hawaiian</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="p-71" class="level3">
+<h3>Ethnicity Summary Table</h3>
+<p>To view the original section please click <a
+href="#ch-1-4">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Ethnicity</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Hispanic</td>
+<td style="text-align: center;">Refer to <strong>1.3c</strong></td>
+<td style="text-align: center;">Refer to <strong>1.3c</strong></td>
+<td style="text-align: center;">Refer to <strong>1.3c</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Middle Eastern</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="p-72" class="level3">
+<h3>Sex Summary Table</h3>
+<p>To view the original section please click <a
+href="#ch-1-5">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sex</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Male</td>
+<td style="text-align: center;"><span
+class="lv c00ff00">None</span></td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;">Not measured</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Female</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Non-binary</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="p-73" class="level3">
+<h3>Sexual Orientation Summary Table</h3>
+<p>To view the original section please click <a
+href="#ch-1-6">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sexual Orientation</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Heterosexual (excludes LGBTQ+)</td>
+<td style="text-align: center;"><span
+class="lv c00ff00">None</span></td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;">Not measured</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Homosexual</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bisexual</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pansexual</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Asexual</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c4a86e8">Minimal</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="p-74" class="level3">
+<h3>Gender Identity Summary Table</h3>
+<p>To view the original section please click <a
+href="#ch-1-7">here</a></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Sexual Orientation</th>
+<th style="text-align: center;">Discrimination</th>
+<th style="text-align: center;">Research</th>
+<th style="text-align: center;">CCT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Cisgender (excludes LGBTQ+)</td>
+<td style="text-align: center;"><span
+class="lv c00ff00">None</span></td>
+<td style="text-align: center;">Not measured</td>
+<td style="text-align: center;">Not measured</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transgender</td>
+<td style="text-align: center;"><span
+class="lv cff9900">Medium</span></td>
+<td style="text-align: center;"><span
+class="lv cff00ff">Extensive</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Genderfluid</td>
+<td style="text-align: center;"><span
+class="lv cff0000">High</span></td>
+<td style="text-align: center;"><span
+class="lv c9900ff">Adequate</span></td>
+<td style="text-align: center;"><span
+class="lv c0000ff">Limited</span></td>
+</tr>
+</tbody>
+</table>
+<p>(end of “Data Tables from Part 1” section)</p>
+</section>
+</section>
+<section id="ch-1-9" class="level2 view chapter" data-part="part-1">
+<h2 class="view chapter" data-part="part-1">Conclusion to Part 1</h2>
+<p><span id="p-75"></span>Throughout the “Scrutinizing Discrepancies”
+segment, I have been able to scrutinize the discrepancies between the
+experience (and treatment) of some people within the American healthcare
+environment versus others. This gives us a very detailed insight into
+the very real everyday circumstances of people who belong to
+underrepresented demographics.</p>
+<p>But all of the efforts I’ve spent into making this data more
+accessible for all, are completely redundant if I do not interpret this
+data and advocate for using it for the better. So after I have finally
+demonstrated all my research, now is the perfect time to reveal what I
+plan to do with it.</p>
+<p><strong>Introducing the Neo-Competency healthcare model.</strong>
+<strong><em>Equitability for All.</em></strong></p>
+</section>
+<section id="part-2" class="level2 view part">
+<h2 class="view part">Part 2: The Neo-Competency Model</h2>
+<div class="callout-note" data-appearance="simple" data-icon="false">
+<p><strong>Section Overview</strong><br />
+In this section, I will:</p>
+<ul>
+<li>Use my research to learn more about the structure of current
+cultural competency training standards</li>
+<li>Introduce a proposed addition to existing standards and identify
+what changes need to be made to the CCT training program at the national
+level</li>
+</ul>
+</div>
+<p><em>Equitability for all.</em></p>
+</section>
+<section id="ch-2-1" class="level2 view chapter" data-part="part-2">
+<h2 class="view chapter" data-part="part-2">2.1 Introduction to the
+Neo-Competency Model</h2>
+<section id="p-79" class="level3">
+<h3>Introduction</h3>
+<p><strong>“Injustice anywhere is a threat to justice
+everywhere”</strong></p>
+<p>These words of wisdom come from Dr. Martin Luther King Jr., a
+prominent Black civil rights activist who stated this very real concern
+in his 1963 <em>Letter from Birmingham Jail</em>.</p>
+<p>Yet so many people face this injustice in every waking hour,
+relentless, merciless oppression, and they did no wrong except for a
+part of their identity being unacceptable according to some. Whether
+it’s innocent civilians devastated by wars half a world away, or people,
+whose desire for radical difference within society, or even tranquil
+coexistence with others, appears to be a pestilence when it actually
+isn’t, face persecution within certain regions of the globe for this
+desire, the war against injustice is not one that can be won.</p>
+<p><span id="p-80"></span>Just like climate change, however, this war
+against injustice can be greatly slowed down, but a complete,
+once-and-for-all liquidation of this war is extremely unlikely or even
+impossible, humans are not perfect, and that’s what makes us human. We
+need to work around the problem instead of continuing to run straight
+into it like a wall.</p>
+<p>This wall may seem too wide to go around at first, but every earthly
+object, living or nonliving, is finite. There may or may not be anything
+stopping us from crossing when we reach the top of the wall, but there
+is a 0% probability of us overcoming the wall if we just don’t do
+anything. Any post-wall obstructions constitute a bridge that we cannot
+figure out how to cross until we reach it first.</p>
+<p>Now is the perfect time to mention the ladder we will use to climb
+the wall.</p>
+<p><span id="p-81"></span><strong>Introducing the Neo-Competency
+healthcare model.</strong> <strong><em>Equitability for
+All.</em></strong></p>
+<p><em>What is the Neo-Competency healthcare model?</em></p>
+<p>Currently, within the United States, there is no single universal or
+federally mandated set of guidelines for the operation of cultural
+competency training programs within hospitals. This responsibility is
+entirely delegated to the individual states.</p>
+<p>The Neo-Competency (meaning, a novel redefinition of cultural
+competency) model aims to introduce a new standard within the United
+States Department of Health and Human Services (DHHS) that can be pushed
+out to every corner of the nation, essentially unifying such an
+overlooked and underfunded aspect of the healthcare system today.</p>
+<p><span id="p-82"></span><em>Some of the ladder’s rungs are already
+there.</em></p>
+<p>My intention here is not a complete overhaul of the current CCT
+system. We don’t have to start from scratch, or build our way up from
+nothing. We can simply continue to build onto what already exists and
+works, making simple revisions based on what needs to be done according
+to what we’ve previously observed within the healthcare setting.</p>
+<p><em>Why “equitability for all”?</em></p>
+<p>This is a very profound question that I can now introduce the context
+to answer.</p>
+<p><span id="p-83"></span>It helps to use yet another metaphor and think
+of this situation like this:</p>
+<p><em>A crowd of people is being given a pair of shoes each, for free,
+but they don’t get to choose the pair. None of them own any footwear
+prior to the aforementioned distribution.</em></p>
+<p>The footwear distributors pitch their venture centered around one of
+these values:</p>
+<ul>
+<li><strong>Reality:</strong> Based on supply, some people are given
+bigger shoes than fit them, while the rest are given smaller shoes than
+they can wear. This works out for nobody.</li>
+<li><strong>Equality:</strong> Everyone gets the same sized shoe. Some
+manage. Most don’t.</li>
+</ul>
+<p>The one we actually want:</p>
+<ul>
+<li><strong>Equity:</strong> Everyone is given a pair of shoes that is
+their individual size.</li>
+</ul>
+<p><span id="p-84"></span>There is one more scope that I may be able to
+pursue in the distant future within the healthcare system (obviously in
+a context unrelated to shoes):</p>
+<ul>
+<li><strong>Justice:</strong> There is enough supply procured for
+everyone to pick a size that fits them.</li>
+</ul>
+<p>Fairness for all? The word “fair” is too vague (it could refer to
+equity or equality). Justice for all? A scope we haven’t reached yet.
+Equality for all? Ineffective. Reality for all? This is the currently
+existing model that is already in use by the healthcare system.</p>
+<p>Equity for all? At heart, this is what we want, but without our
+actual context, it appears to refer to something in a financial or
+corporate context.</p>
+<p><strong><em>Equitability for all?</em></strong>
+<strong>Perfect.</strong></p>
+</section>
+</section>
+<section id="ch-2-2" class="level2 view chapter" data-part="part-2">
+<h2 class="view chapter" data-part="part-2">2.2 The Culturally &amp;
+Linguistically Appropriate Services Standards</h2>
+<section id="p-86" class="level3">
+<h3>Introduction to CLAS Standards</h3>
+<p>Now that I have my “equitability for all” mantra (or credo, motto,
+doctrine, whatever epithet you wish to know it by doesn’t matter as long
+as you understand the core idea) set in stone, before we can begin to
+add more rungs to the ladder, we need to turn the limelight over to the
+rungs that already exist.</p>
+<p>The Think Cultural Health initiative (<a
+href="http://thinkculturalhealth.hhs.gov">thinkculturalhealth.hhs.gov</a>),
+a department of the DHHS, has created a set of 15 standards &amp;
+guidelines that have some semblance of cultural competency training, and
+although it is not federally mandated, it has helped shape some of the
+statewide cultural competency training initiatives and programs that
+already exist within the United States. I will be going over them
+now.</p>
+<p>For more information, please click <a
+href="https://thinkculturalhealth.hhs.gov/assets/pdfs/EnhancedNationalCLASStandards_Revised_June2025.pdf">here</a>.
+These standards were last revised June 2025.</p>
+</section>
+<section id="p-87" class="level3">
+<h3>National Standards for Culturally and Linguistically Appropriate
+Services (CLAS) in Health and Health Care</h3>
+<p>The National CLAS Standards are intended to promote health, improve
+quality and help eliminate health care disparities by establishing a
+blueprint for health and health care organizations to:</p>
+<p><strong>Principal Standard:</strong></p>
+<ol type="1">
+<li>Provide effective, understandable, and respectful quality care and
+services that respond to cultural health beliefs and practices,
+languages, health literacy, and other communication needs.</li>
+</ol>
+<p><span id="p-88"></span><strong>Governance, Leadership, and
+Workforce:</strong></p>
+<ol start="2" type="1">
+<li>Advance and sustain organizational governance and leadership that
+promotes CLAS through policy, practices, and allocated resources.</li>
+<li>Recruit, promote, equip, and support a governance, leadership, and
+workforce that respond to the digital, cultural and language needs of
+the population.</li>
+<li>Educate and train governance, leadership, and workforce regularly on
+CLAS practices and resources.</li>
+</ol>
+<p><strong>Communication and Language Assistance:</strong></p>
+<ol start="5" type="1">
+<li>Offer language assistance to individuals who have limited English
+proficiency and/or other communication needs, at no cost to them, to
+facilitate timely access to all health care and services.</li>
+<li>Inform all individuals, in writing and orally, of the availability
+of language assistance services in English and other languages that
+serve their linguistic needs.</li>
+<li><span id="p-89"></span>Ensure the competence of individuals
+providing language assistance through training and certification, when
+available, recognizing that the use of untrained individuals and/or
+minors as interpreters should be avoided and discouraged.</li>
+<li>Provide easy-to-understand digital and print materials and signage
+in the languages commonly used by the populations in the service
+area.</li>
+</ol>
+<p><strong>Engagement, Continuous Improvement, and
+Accountability:</strong></p>
+<ol start="9" type="1">
+<li>Establish culturally and linguistically appropriate goals, policies,
+and management accountability, and infuse them throughout the
+organization’s planning and operations.</li>
+<li>Conduct ongoing assessments of the organization’s integration of
+CLAS-related activities and measures into quality improvement
+activities.</li>
+<li>Collect and maintain accurate and reliable demographic data to
+monitor and evaluate the impact of CLAS on health outcomes and to inform
+service delivery</li>
+<li><span id="p-90"></span>Conduct regular assessments of community
+health assets and needs and use the results to plan and implement
+services that respond to the cultural and linguistic needs of
+populations in the service area.</li>
+<li>Partner with the community to design, implement, and evaluate
+cultural and linguistically appropriate practices and impact.</li>
+<li>Create culturally and linguistically appropriate processes to
+identify, prevent, and resolve conflicts, complaints, or
+grievances.</li>
+<li>Communicate the organization’s progress in implementing and
+sustaining CLAS to all stakeholders, constituents, and the general
+public.</li>
+</ol>
+</section>
+</section>
+<section id="ch-2-3" class="level2 view chapter" data-part="part-2">
+<h2 class="view chapter" data-part="part-2">2.3 Summary of Part 1:
+Addressing Pre-existing Issues Within Healthcare</h2>
+<section id="p-92" class="level3">
+<h3>Recap of Part 1</h3>
+<p>Now that we’ve gone over the CLAS standards, we can find out how to
+construct the missing rungs of the ladder that will get us over the
+healthcare barrier. But first, we need to find out what to construct! So
+we must return back to part 1 of this presentation for a little bit,
+specifically observing the data tables. [You can find the collection of
+data tables from part 1 by clicking <a href="#ch-1-8">here</a>, and
+information on the grading scale <a href="#p-12">here</a>.]</p>
+<p>As you remember, my grading scale assessed each “specimen” based on
+how much the specimen was discriminated against within healthcare, how
+easy access to healthcare-related research about this specimen was
+available, and how well available cultural competency training was for
+this specimen.</p>
+<p>Let’s take a quick look at my grading scale before I begin revisiting
+the specimens.</p>
+<p><span id="p-93"></span>A quick summary of my grading scale: (&lt;-
+worse | better -&gt;)</p>
+<p><strong>Discrimination Level per sample (specimen):</strong> <span
+class="lv cff0000">High</span> | <span class="lv cff9900">Medium</span>
+| <span class="lv cffff00">Low</span> | <span
+class="lv c00ff00">None</span></p>
+<p><strong>Research Access per sample:</strong> <span
+class="lv c4a86e8">Minimal</span> | <span
+class="lv c0000ff">Limited</span> | <span
+class="lv c9900ff">Adequate</span> | <span
+class="lv cff00ff">Extensive</span></p>
+<p><strong>CCT Development per sample:</strong> <span
+class="lv c4a86e8">Minimal</span> | <span
+class="lv c0000ff">Limited</span> | <span
+class="lv c9900ff">Adequate</span> | <span
+class="lv cff00ff">Extensive</span></p>
+<p>Now I will be looking at samples per category that are worse than
+<span class="lv cffff00">Low</span> / <span
+class="lv c9900ff">Adequate</span>.</p>
+<p>This includes samples that experience <span
+class="lv cff0000">High</span> and <span
+class="lv cff9900">Medium</span> levels of discrimination, and samples
+with <span class="lv c4a86e8">Minimal</span> or <span
+class="lv c0000ff">Limited</span> access to research or cultural
+competency training.</p>
+</section>
+<section id="p-94" class="level3">
+<h3>Areas to Consider Improvement: Discrimination</h3>
+<p><span class="lv cff0000"><strong>High</strong></span></p>
+<ul>
+<li>Religion: Islam</li>
+<li>Race: Black, Latino</li>
+<li>Ethnicity: Middle Eastern</li>
+<li>Sex: Nonbinary</li>
+<li>Sexual Orientation: Bisexual</li>
+<li>Gender Identity: Genderfluid</li>
+</ul>
+<p><span class="lv cff9900"><strong>Medium</strong></span></p>
+<ul>
+<li>Religion: Judaism, Hinduism, Sikhism, Buddhism, Indigenous</li>
+<li>Race: Asian, Indigenous &amp; Hawaiian</li>
+<li>Sex: Female</li>
+<li>Sexual Orientation: Homosexual, Pansexual, Asexual</li>
+<li>Gender Identity: Transgender</li>
+</ul>
+<p><strong>Not measured</strong></p>
+<ul>
+<li>Religion: Baha’i</li>
+</ul>
+<p>*All control values are marked as “Not measured” for Questions 2
+&amp; 3 and “None” for Question 1.</p>
+</section>
+<section id="p-95" class="level3">
+<h3>Areas to Consider Improvement: Research</h3>
+<p><span class="lv c4a86e8"><strong>Minimal</strong></span></p>
+<ul>
+<li>Religion: Hinduism, Sikhism, Buddhism, Baha’i</li>
+</ul>
+<p><span class="lv c0000ff"><strong>Limited</strong></span></p>
+<ul>
+<li>Religion: Judaism</li>
+</ul>
+</section>
+<section id="p-96" class="level3">
+<h3>Areas to Consider Improvement: CCT Suitability</h3>
+<p><span class="lv c4a86e8"><strong>Minimal</strong></span></p>
+<ul>
+<li>Religion: Hinduism, Sikhism, Baha’i</li>
+<li>Race: Hawaiian</li>
+<li>Sexual Orientation: Asexual</li>
+</ul>
+<p><span class="lv c0000ff"><strong>Limited</strong></span></p>
+<ul>
+<li>Religion: Islam</li>
+<li>Ethnicity: Middle Eastern</li>
+<li>Sex: Nonbinary</li>
+<li>Sexual Orientation: Bisexual, Pansexual</li>
+<li>Gender Identity: Transgender, Genderfluid</li>
+</ul>
+</section>
+</section>
+<section id="ch-2-4" class="level2 view chapter" data-part="part-2">
+<h2 class="view chapter" data-part="part-2">2.4 Final Amendment
+Recommendation</h2>
+<section id="p-98" class="level3">
+<h3>Introduction to the Amendment</h3>
+<p>The conclusive output of this entire presentation is meant to mandate
+and improve cultural competency training standards within the United
+States with the ultimate goal of improving equitability within the
+United States healthcare system. Though this will take more than just
+one research presentation, changing even the most rudimentary of
+documents can make a start, and this is exactly what we will do
+today.</p>
+<p>The original document will be annotated to depict the before (the
+current document) and proposed after (with the amendment) of the CLAS
+standards list. In the next slide, we will talk about the style guide I
+will be using to write the proposed amendment, and how to interpret it.
+Please note, there will be separate sections for the original, annotated
+and final document.</p>
+</section>
+<section id="p-99" class="level3">
+<h3>Revision Style Guide</h3>
+<p>A brief overview of what the revised amendment will look like:</p>
+<ol type="1">
+<li>Deletions will be marked with the text to be deleted marked with a
+<del>strikethrough</del>.<br />
+<strong>Original:</strong> Cultural competence training programs need
+improvement.<br />
+<strong>Revised example:</strong> Cultural <del>competence</del>
+training programs need improvement.<br />
+<strong>Final:</strong> Cultural training programs need
+improvement.</li>
+<li>Replacements will be marked in conjunction with Rule 1, with the new
+text in <strong>bold</strong>. Additions shall follow the latter and the
+added text will be <mark>highlighted</mark>.<br />
+<strong>Original:</strong> Cultural competence training programs need
+improvement.<br />
+<strong>Revised example:</strong> Cultural <del>competence</del>
+<strong>competency</strong> training programs need improvement.<br />
+<strong>Final:</strong> Cultural competency training programs need
+improvement.</li>
+</ol>
+</section>
+<section id="p-100" class="level3">
+<h3>Original Document</h3>
+<section id="p-101" class="level4">
+<h4>National Standards for Culturally and Linguistically Appropriate
+Services (CLAS) in Health and Health Care</h4>
+<p>The National CLAS Standards are intended to promote health, improve
+quality and help eliminate health care disparities by establishing a
+blueprint for health and health care organizations to:</p>
+<p><strong>Principal Standard:</strong></p>
+<ol type="1">
+<li>Provide effective, understandable, and respectful quality care and
+services that respond to cultural health beliefs and practices,
+languages, health literacy, and other communication needs.</li>
+</ol>
+<p><span id="p-102"></span><strong>Governance, Leadership, and
+Workforce:</strong></p>
+<ol start="2" type="1">
+<li>Advance and sustain organizational governance and leadership that
+promotes CLAS through policy, practices, and allocated resources.</li>
+<li>Recruit, promote, equip, and support a governance, leadership, and
+workforce that respond to the digital, cultural and language needs of
+the population.</li>
+<li>Educate and train governance, leadership, and workforce regularly on
+CLAS practices and resources.</li>
+</ol>
+<p><strong>Communication and Language Assistance:</strong></p>
+<ol start="5" type="1">
+<li>Offer language assistance to individuals who have limited English
+proficiency and/or other communication needs, at no cost to them, to
+facilitate timely access to all health care and services.</li>
+<li>Inform all individuals, in writing and orally, of the availability
+of language assistance services in English and other languages that
+serve their linguistic needs.</li>
+<li><span id="p-103"></span>Ensure the competence of individuals
+providing language assistance through training and certification, when
+available, recognizing that the use of untrained individuals and/or
+minors as interpreters should be avoided and discouraged.</li>
+<li>Provide easy-to-understand digital and print materials and signage
+in the languages commonly used by the populations in the service
+area.</li>
+</ol>
+<p><strong>Engagement, Continuous Improvement, and
+Accountability:</strong></p>
+<ol start="9" type="1">
+<li>Establish culturally and linguistically appropriate goals, policies,
+and management accountability, and infuse them throughout the
+organization’s planning and operations.</li>
+<li>Conduct ongoing assessments of the organization’s integration of
+CLAS-related activities and measures into quality improvement
+activities.</li>
+<li>Collect and maintain accurate and reliable demographic data to
+monitor and evaluate the impact of CLAS on health outcomes and to inform
+service delivery</li>
+<li><span id="p-104"></span>Conduct regular assessments of community
+health assets and needs and use the results to plan and implement
+services that respond to the cultural and linguistic needs of
+populations in the service area.</li>
+<li>Partner with the community to design, implement, and evaluate
+cultural and linguistically appropriate practices and impact.</li>
+<li>Create culturally and linguistically appropriate processes to
+identify, prevent, and resolve conflicts, complaints, or
+grievances.</li>
+<li>Communicate the organization’s progress in implementing and
+sustaining CLAS to all stakeholders, constituents, and the general
+public.</li>
+</ol>
+</section>
+</section>
+<section id="p-105" class="level3">
+<h3>Annotated Document</h3>
+<section id="p-106" class="level4">
+<h4>National Standards for Culturally and Linguistically Appropriate
+Services (CLAS) in Health and Health Care</h4>
+<p>The National CLAS Standards are intended to promote health, improve
+quality and help eliminate health care disparities by establishing a
+blueprint for health and health care organizations to:</p>
+<p><strong>Principal Standard:</strong></p>
+<ol type="1">
+<li>Provide effective, understandable,
+<mark><strong>comprehensive</strong></mark> and respectful quality
+care<mark>, treatment,</mark> and services <mark><strong>to every single
+patient, regardless of age, race, religion, ethnicity, sex,</strong>
+<strong>sexual orientation, gender identity, income, language status, or
+any other intersection</strong> <strong>of identity,</strong></mark>
+that respond to cultural health beliefs and practices, languages, health
+literacy, and other communication needs.</li>
+</ol>
+<p><span id="p-107"></span><strong>Governance, Leadership, and
+Workforce:</strong></p>
+<ol start="2" type="1">
+<li>Advance and sustain organizational governance and leadership that
+promotes CLAS through policy, practices, and allocated resources.</li>
+<li>Recruit, promote, equip, and support a governance, leadership, and
+workforce that respond to the digital, cultural and language needs of
+the population.</li>
+<li>Educate and train governance, leadership, and workforce regularly on
+CLAS practices and resources.</li>
+</ol>
+<p><strong>Communication and Language Assistance:</strong></p>
+<ol start="5" type="1">
+<li>Offer language assistance to individuals who have limited English
+proficiency and/or other communication needs, at no cost to them, to
+facilitate timely access to all health care and services.</li>
+<li>Inform all individuals, in writing and orally, of the availability
+of language assistance services in English and other languages that
+serve their linguistic needs.</li>
+<li><span id="p-108"></span>Ensure the competence of individuals
+providing language assistance through training and certification, when
+available, recognizing that the use of untrained individuals and/or
+minors as interpreters should be avoided and discouraged.</li>
+<li>Provide easy-to-understand digital and print materials and signage
+in the languages commonly used by the populations in the service
+area.</li>
+</ol>
+<p><strong>Engagement, Continuous Improvement, and
+Accountability:</strong></p>
+<ol start="9" type="1">
+<li>Establish culturally and linguistically appropriate goals, policies,
+and management accountability, and infuse them throughout the
+organization’s planning and operations.</li>
+<li>Conduct ongoing assessments of the organization’s integration of
+CLAS-related activities and measures into quality improvement
+activities.</li>
+<li>Collect and maintain accurate and reliable demographic data to
+monitor and evaluate the impact of CLAS on health outcomes and to inform
+service delivery</li>
+<li><span id="p-109"></span>Conduct regular assessments of community
+health assets and needs and use the results to plan and implement
+services that respond to the cultural and linguistic needs of
+populations in the service area.</li>
+<li>Partner with the community to design, implement, and evaluate
+cultural and linguistically appropriate practices and impact.</li>
+<li>Create culturally and linguistically appropriate processes to
+identify, prevent, and resolve conflicts, complaints, or
+grievances.</li>
+<li>Communicate the organization’s progress in implementing and
+sustaining CLAS to all stakeholders, constituents, and the general
+public.</li>
+</ol>
+</section>
+</section>
+<section id="p-110" class="level3">
+<h3>Final Document</h3>
+<section id="p-111" class="level4">
+<h4>National Standards for Culturally and Linguistically Appropriate
+Services (CLAS) in Health and Health Care</h4>
+<p>The National CLAS Standards are intended to promote health, improve
+quality and help eliminate health care disparities by establishing a
+blueprint for health and health care organizations to:</p>
+<p>Principal Standard:</p>
+<ol type="1">
+<li>Provide effective, understandable, comprehensive and respectful
+quality care, treatment, and services to every single patient,
+regardless of age, race, religion, ethnicity, sex, sexual orientation,
+gender identity, income, language status, or any other intersection of
+identity, that respond to cultural health beliefs and practices,
+languages, health literacy, and other communication needs.</li>
+</ol>
+<p><span id="p-112"></span><strong>Governance, Leadership, and
+Workforce:</strong></p>
+<ol start="2" type="1">
+<li>Advance and sustain organizational governance and leadership that
+promotes CLAS through policy, practices, and allocated resources.</li>
+<li>Recruit, promote, equip, and support a governance, leadership, and
+workforce that respond to the digital, cultural and language needs of
+the population.</li>
+<li>Educate and train governance, leadership, and workforce regularly on
+CLAS practices and resources.</li>
+</ol>
+<p><strong>Communication and Language Assistance:</strong></p>
+<ol start="5" type="1">
+<li>Offer language assistance to individuals who have limited English
+proficiency and/or other communication needs, at no cost to them, to
+facilitate timely access to all health care and services.</li>
+<li>Inform all individuals, in writing and orally, of the availability
+of language assistance services in English and other languages that
+serve their linguistic needs.</li>
+<li><span id="p-113"></span>Ensure the competence of individuals
+providing language assistance through training and certification, when
+available, recognizing that the use of untrained individuals and/or
+minors as interpreters should be avoided and discouraged.</li>
+<li>Provide easy-to-understand digital and print materials and signage
+in the languages commonly used by the populations in the service
+area.</li>
+</ol>
+<p><strong>Engagement, Continuous Improvement, and
+Accountability:</strong></p>
+<ol start="9" type="1">
+<li>Establish culturally and linguistically appropriate goals, policies,
+and management accountability, and infuse them throughout the
+organization’s planning and operations.</li>
+<li>Conduct ongoing assessments of the organization’s integration of
+CLAS-related activities and measures into quality improvement
+activities.</li>
+<li>Collect and maintain accurate and reliable demographic data to
+monitor and evaluate the impact of CLAS on health outcomes and to inform
+service delivery</li>
+<li><span id="p-114"></span>Conduct regular assessments of community
+health assets and needs and use the results to plan and implement
+services that respond to the cultural and linguistic needs of
+populations in the service area.</li>
+<li>Partner with the community to design, implement, and evaluate
+cultural and linguistically appropriate practices and impact.</li>
+<li>Create culturally and linguistically appropriate processes to
+identify, prevent, and resolve conflicts, complaints, or
+grievances.</li>
+<li>Communicate the organization’s progress in implementing and
+sustaining CLAS to all stakeholders, constituents, and the general
+public.</li>
+</ol>
+</section>
+</section>
+</section>
+<section id="ch-2-5" class="level2 view chapter" data-part="part-2">
+<h2 class="view chapter" data-part="part-2">2.5 Ultimate Conclusion</h2>
+<section id="p-116" class="level3">
+<h3>Conclusion</h3>
+<p>After extensive research and a proposed amendment to a national
+document, we now have the grounds necessary to truly answer the
+questions posed at the start. I will now be answering them concisely and
+individually:</p>
+<p><strong>Are modern cultural competency training initiatives and
+programs adequate enough to address the barriers of intersectionality in
+American healthcare?</strong></p>
+<p>Cultural competency training has indisputably been unevenly
+developed, but as the population becomes more diverse and more resources
+for such development are accessible, training development will become
+more balanced over a period of time.</p>
+<p><span id="p-117"></span><strong>Is research about major demographics
+equally accessible within healthcare?</strong></p>
+<p>This is a very similar situation to the cultural competency training
+imbalance; as the population grows more diverse, it is very likely that
+there will be more resources available to conduct more research on
+underrepresented demographics.</p>
+<p><strong>What is the healthcare experience like for people of
+different demographics?</strong></p>
+<p>The healthcare experience can vary radically for people of different
+demographics or intersections of identity. Nevertheless, American
+healthcare is still competent.</p>
+<p><span id="p-118"></span><strong><em>Why couldn’t we have just
+answered those questions right off the bat?</em></strong></p>
+<p>If I gave you the answers then and there, there would be no further
+imploring, no further probing or curiosity, and there would certainly be
+no deeper understanding or knowledge of the complexity of the American
+healthcare system available to you.</p>
+<p>The answers are right there; all of the research we have gone over
+today has helped <em>explain</em> the answers, and it is this very
+aspect, this very feature, of explorative research projects, that
+enriches your mind, enabling you to help take small steps towards make
+change for the better in the future. <strong>Thanks for joining me
+today!</strong></p>
+<p><em>A table of contents can be found at the very beginning of this
+presentation; immediately following this segment is the list of sources
+used.</em></p>
+</section>
+</section>
+<section id="works-cited" class="level2 view chapter">
+<h2 class="view chapter">Works Cited</h2>
+<ol type="1">
+<li><span id="ref-1"></span>Padela, Aasim I., et al. Associations
+Between Everyday and Medical Setting-Based Discrimination and Religious
+and Sociodemographic Characteristics of Muslim Americans: Findings from
+a National Survey. <em>Journal of Immigrant and Minority Health</em>,
+2024, Springer, <a
+href="https://doi.org/10.1007/s10903-024-01633-2">doi:10.1007/s10903-024-01633-2</a>.</li>
+<li><span id="ref-2"></span>Padela, Aasim I., and Farah Zaidi. The
+Islamic Tradition and Health Inequities: A Preliminary Conceptual Model
+Based on a Systematic Literature Review of Muslim Health-Care
+Disparities. <em>Avicenna Journal of Medicine</em>, vol. 8, no. 1, 2018,
+pp. 1–13, <a
+href="https://doi.org/10.4103/ajm.AJM_67_17">doi:10.4103/ajm.AJM_67_17</a>.</li>
+<li><span id="ref-3"></span>Michelson, Kelly N., et al. Antisemitism in
+American Healthcare: A Survey Study of Reported Experiences. <em>Journal
+of General Internal Medicine</em>, vol. 40, no. 8, 2025, pp. 1940–1943.
+Springer, <a
+href="https://doi.org/10.1007/s11606-024-09159-x">doi:10.1007/s11606-024-09159-x</a>.</li>
+<li><span id="ref-4"></span>Cadge, Indy, and Rebecca Sachs Norris.
+Religious Diversity and Chaplaincy: Lessons from Healthcare. <em>Journal
+of Religion and Health</em>, vol. 51, no. 4, 2012, pp. 1238–1247, <a
+href="https://doi.org/10.1007/s10943-010-9405-4">doi:10.1007/s10943-010-9405-4</a>.</li>
+<li><span id="ref-5"></span>Koenig, Harold G. <em>Religion and Medicine
+IV: Religion, Physical Health, and Clinical Implications.</em>
+<em>International Journal of Psychiatry in Medicine</em>, vol. 31, no.
+3, 2001, pp. 321–336. <a
+href="https://doi.org/10.2190/XCP0-6P4M-9D86-M7A3">doi:10.2190/XCP0-6P4M-9D86-M7A3</a>.</li>
+<li><span id="ref-6"></span>Pew Research Center. “Global Christianity –
+A Report on the Size and Distribution of the World’s Christian
+Population.” <em>Pew Research Center</em>, 19 Dec. 2011, <a
+href="https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/">https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/</a>.</li>
+<li><span id="ref-7"></span>Pew Research Center. “Hindus.” <em>The
+Global Religious Landscape</em>, 18 Dec. 2012, Pew Research Center.</li>
+<li><span id="ref-8"></span>Misra, Ranjita, and Haslyn Hunte. Perceived
+Discrimination and Health Outcomes among Asian Indians in the United
+States. <em>BMC Health Services Research</em>, vol. 16, no. 567, 2016,
+Springer Nature, <a
+href="https://doi.org/10.1186/s12913-016-1821-8">doi:10.1186/s12913-016-1821-8</a>.</li>
+<li><span id="ref-9"></span>Narayan, M. C. Culture’s Effects on Pain
+Assessment and Management. <em>American Journal of Nursing</em>,
+vol. 110, no. 4, 2010, pp. 38–47. <a
+href="https://doi.org/10.1097/01.NAJ.0000370157.33223.6d">doi:10.1097/01.NAJ.0000370157.33223.6d</a>.</li>
+<li><span id="ref-10"></span>Nadimpalli, Sarah B., et al. The
+Association between Discrimination and the Health of Sikh Asian Indians.
+<em>Health Psychology</em>, vol. 35, no. 4, 2016, pp. 351–355. American
+Psychological Association, <a
+href="https://doi.org/10.1037/hea0000268">doi:10.1037/hea0000268</a>.</li>
+<li><span id="ref-11"></span>Ghuman, Sharon J., et al. Perceptions of
+Discrimination among Sikh Asian Indians. <em>Health &amp; Social
+Work</em>, vol. 38, no. 4, 2013, pp. 227–233. <a
+href="https://doi.org/10.1093/hsw/hlt024">doi:10.1093/hsw/hlt024</a>.</li>
+<li><span id="ref-12"></span>“Buddhist Patient: Developing Cultural
+competency in Health Professionals.” <em>ResearchGate</em>, 5 May 2026,
+<a
+href="http://www.researchgate.net/publication/403483596_Buddhist_Patient_Developing_Cultural_Competence_in_Health_Professionals">www.researchgate.net/publication/403483596_Buddhist_Patient_Developing_Cultural_Competence_in_Health_Professionals</a>.</li>
+<li><span id="ref-13"></span>Swihart, Diana L., et al. “Cultural
+Religious competency in Clinical Practice.” <em>StatPearls</em>,
+StatPearls Publishing, 2023. <em>NCBI Bookshelf</em>, <a
+href="http://www.ncbi.nlm.nih.gov/books/NBK493225/">www.ncbi.nlm.nih.gov/books/NBK493225/</a>.</li>
+<li><span id="ref-14"></span>“Other Religions.” <em>Pew Research
+Center</em>, 18 Dec. 2012, <a
+href="http://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-other/">www.pewresearch.org/religion/2012/12/18/global-religious-landscape-other/</a>.</li>
+<li><span id="ref-15"></span>Findling, Matthew G., et al. Discrimination
+in the United States: Experiences of Native Americans. <em>JAMA Network
+Open</em>, vol. 2, no. 7, 2019, <a
+href="https://doi.org/10.1001/jamanetworkopen.2019.6562">doi:10.1001/jamanetworkopen.2019.6562</a>.</li>
+<li><span id="ref-16"></span>Nong, Paige, et al. Patient-Reported
+Experiences of Discrimination in the US Health Care System. <em>JAMA
+Network Open</em>, vol. 3, no. 12, 2020, <a
+href="https://doi.org/10.1001/jamanetworkopen.2020.29650">doi:10.1001/jamanetworkopen.2020.29650</a>.</li>
+<li><span id="ref-17"></span>Truong, Mandy, et al. Interventions to
+Improve Cultural Competency in Healthcare: A Systematic Review of
+Reviews. <em>BMC Health Services Research</em>, vol. 14, no. 99, 2014,
+<a
+href="https://doi.org/10.1186/1472-6963-14-99">doi:10.1186/1472-6963-14-99</a>.</li>
+<li><span id="ref-18"></span>Marcelin, Jasmine R., et al. The Impact of
+Unconscious Bias in Healthcare: How to Recognize and Mitigate It.
+<em>Journal of Infectious Diseases</em>, vol. 220, suppl. 2, 2019,
+pp. S62–S73, <a
+href="https://doi.org/10.1093/infdis/jiz214">doi:10.1093/infdis/jiz214</a>.</li>
+<li><span id="ref-19"></span>Betancmyt, Joseph R., et al. Defining
+Cultural competency: A Practical Framework for Addressing Racial/Ethnic
+Disparities in Health and Health Care. <em>Public Health Reports</em>,
+vol. 118, no. 4, 2003, pp. 293–302, <a
+href="https://doi.org/10.1093/phr/118.4.293">doi:10.1093/phr/118.4.293</a>.</li>
+<li><span id="ref-20"></span>Dieleman, Joseph L., et al. US Health Care
+Spending by Race and Ethnicity, 2002–2016. <em>JAMA</em>, vol. 326, no.
+7, 2021, pp. 649–659, <a
+href="https://doi.org/10.1001/jama.2021.9644">doi:10.1001/jama.2021.9644</a>.</li>
+<li><span id="ref-21"></span>Koh, Howard K., et al. Asian American
+Health Research: Gaps and Opportunities. <em>American Journal of Public
+Health</em>, vol. 104, suppl. 3, 2014, pp. S288–S289, <a
+href="https://doi.org/10.2105/AJPH.2014.302130">doi:10.2105/AJPH.2014.302130</a>.</li>
+<li><span id="ref-22"></span>Look, Mele A., et al. Assessment and
+Priorities for Health &amp; Ill-Being in Native Hawaiians &amp; Pacific
+Islanders. <em>American Journal of Public Health</em>, vol. 103, no. 6,
+2013, pp. 972–979, <a
+href="https://doi.org/10.2105/AJPH.2012.300886">doi:10.2105/AJPH.2012.300886</a>.</li>
+<li><span id="ref-23"></span>Abdulrahim, Sawsan, and Sarah James.
+Discrimination and Healthcare among Arab Americans. Journal of Immigrant
+and Minority Health, vol. 14, no. 4, 2012, pp. 659–666, <a
+href="https://doi.org/10.1007/s10903-011-9462-2">doi:10.1007/s10903-011-9462-2</a>.</li>
+<li><span id="ref-24"></span>Samulowitz, Anke, et al. Brave Men and
+Emotional Women: A Theory-Guided Literature Review on Gender Bias in
+Health Care and Gendered Norms towards Patients with Chronic Pain.
+<em>Pain Research and Management</em>, vol. 2018, 2018, <a
+href="https://doi.org/10.1155/2018/6358624">doi:10.1155/2018/6358624</a>.</li>
+<li><span id="ref-25"></span>James, Sandy E., et al. The Report of the
+2015 U.S. Transgender Survey. National Center for Transgender Equality,
+2016.</li>
+<li><span id="ref-26"></span>Harrison, Jack, et al. Nonbinary Gender
+Identities and Health Care Experiences. <em>Transgender Health</em>,
+vol. 5, no. 4, 2020, pp. 216–223, <a
+href="https://doi.org/10.1089/trgh.2020.0041">doi:10.1089/trgh.2020.0041</a>.</li>
+<li><span id="ref-27"></span>Casey, Liam S., et al. Discrimination in
+the United States: Experiences of Lesbian, Gay, Bisexual, Transgender,
+and Queer Americans. <em>Health Services Research</em>, vol. 54, suppl.
+2, 2019, pp. 1454–1466, <a
+href="https://doi.org/10.1111/1475-6773.13229">doi:10.1111/1475-6773.13229</a>.</li>
+<li><span id="ref-28"></span>Obedin-Maliver, Juno, et al. Lesbian, Gay,
+Bisexual, and Transgender-Related Content in Undergraduate Medical
+Education. <em>JAMA</em>, vol. 306, no. 9, 2011, pp. 971–977, <a
+href="https://doi.org/10.1001/jama.2011.1255">doi:10.1001/jama.2011.1255</a>.</li>
+<li><span id="ref-29"></span>Feinstein, Brian A., and Rebecca L. Dyar.
+Bisexuality, Minority Stress, and Health. <em>Current Sexual Health
+Reports</em>, vol. 9, no. 1, 2017, pp. 42–49, <a
+href="https://doi.org/10.1007/s11930-017-0096-3">doi:10.1007/s11930-017-0096-3</a>.</li>
+<li><span id="ref-30"></span>MacInnis, Cara C., and Gordon Hodson.
+Intergroup Bias toward ‘Group X’: Evidence of Prejudice, Dehumanization,
+Avoidance, and Discrimination against Asexuals. <em>Group Processes
+&amp; Intergroup Relations</em>, vol. 15, no. 6, 2012, pp. 725–743, <a
+href="https://doi.org/10.1177/1368430212442419">doi:10.1177/1368430212442419</a>.</li>
+<li><span id="ref-31"></span>Dubin, Sara N., et al. Transgender Health
+Care: Improving Medical Students’ and Residents’ Training and Awareness.
+<em>Advances in Medical Education and Practice</em>, vol. 9, 2018,
+pp. 377–391, <a
+href="https://doi.org/10.2147/AMEP.S147183">doi:10.2147/AMEP.S147183</a>.</li>
+</ol>
+</section>
+<footer class="colophon">
+<p>Inside the American Healthcare System</p>
+<p>© Zuhaib Syed 2026. All rights reserved.</p>
+</footer>
+</main>
+</div>
+<script>
+{
+ const main=document.getElementById('main'), nav=document.getElementById('toc'), tog=document.getElementById('toggle'), where=document.getElementById('where');
+ const views=[...main.querySelectorAll(':scope > section.view')];
+ const title=v=>v.querySelector(':scope > h2').textContent.trim();
+ const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ // wrap tables for horizontal scroll on phones
+ main.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='tw';t.parentNode.insertBefore(w,t);w.appendChild(t);});
+ main.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener';});
+ // build contents: one collapsible group per part
+ let html='', group=null;
+ views.forEach(v=>{
+  if(v.classList.contains('part')){
+   if(group) html+='</ul></details>';
+   html+='<details open data-part="'+v.id+'"><summary>'+esc(title(v))+'</summary><ul><li><a href="#'+v.id+'">Overview</a></li>';
+   group=v.id;
+  } else if(v.dataset.part){
+   html+='<li><a href="#'+v.id+'">'+esc(title(v))+'</a></li>';
+  } else {
+   if(group){html+='</ul></details>';group=null;}
+   html+='<div class="solo"><a href="#'+v.id+'">'+esc(title(v))+'</a></div>';
+  }
+ });
+ if(group) html+='</ul></details>';
+ nav.innerHTML=html;
+ const links=[...nav.querySelectorAll('a')];
+ // previous / next at the end of each view
+ views.forEach((v,i)=>{
+  const p=views[i-1], n=views[i+1];
+  const d=document.createElement('div'); d.className='pn';
+  d.innerHTML=(p?'<a class="pv" href="#'+p.id+'"><small>Previous</small><b>'+esc(title(p))+'</b></a>':'')+(n?'<a class="nx" href="#'+n.id+'"><small>Next</small><b>'+esc(title(n))+'</b></a>':'');
+  v.appendChild(d);
+  if(v.dataset.part){const k=document.createElement('p');k.className='kicker';const pv=document.getElementById(v.dataset.part);k.textContent=pv?title(pv):'';v.insertBefore(k,v.firstChild);}
+ });
+ const small=window.matchMedia('(max-width:900px)');
+ const setOpen=o=>{document.body.classList.toggle('closed',!o);tog.setAttribute('aria-expanded',String(o));};
+ setOpen(!small.matches);
+ tog.addEventListener('click',()=>setOpen(document.body.classList.contains('closed')));
+ small.addEventListener('change',e=>setOpen(!e.matches));
+ let current=null;
+ function show(id,initial){
+  let el=id?document.getElementById(id):null;
+  let v=el?el.closest('section.view'):null;
+  if(!v){v=views[0];el=v;}
+  if(v!==current){views.forEach(x=>x.hidden=x!==v);current=v;}
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v.id));
+  const grp=nav.querySelector('details[data-part="'+(v.dataset.part||v.id)+'"]'); if(grp) grp.open=true;
+  where.textContent=title(v);
+  if(small.matches) setOpen(false);
+  if(initial&&!id) return;
+  requestAnimationFrame(()=>{ if(el===v){ window.scrollTo(0, Math.max(0, main.getBoundingClientRect().top + window.scrollY - 70)); } else { el.scrollIntoView(); } });
+ }
+ window.addEventListener('hashchange',()=>show(decodeURIComponent(location.hash.slice(1))));
+ show(decodeURIComponent(location.hash.slice(1)),true);
+}
+</script>
+</body>
+</html>
